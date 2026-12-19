@@ -1,0 +1,14 @@
+MuSD
+Copyright (c) 2026, the MuSD authors.
+
+This repository is derived from SiD (Score identity Distillation),
+https://github.com/mingyuanzhou/SiD, Copyright (c) 2024, Mingyuan Zhou,
+licensed under the Apache License, Version 2.0. Files carrying the SiD
+copyright line were modified by the MuSD authors.
+
+The code in this repository is licensed under the Apache License, Version 2.0.
+It loads Stable Diffusion 3.5 Medium (Stability AI) at run time; those weights
+are not part of this repository and are governed by the Stability AI Community
+License (https://huggingface.co/stabilityai/stable-diffusion-3.5-medium).
+Released MuSD weights are derivatives of that model and are distributed under
+the same Stability AI Community License, on the Hugging Face model page.
